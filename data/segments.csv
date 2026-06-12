@@ -1,0 +1,190 @@
+interaction_id,intent_position,intent,intent_display,category,tools_used,did_auth,segment_outcome,segment_outcome_subtype,escalation_manner
+2d831caa-154a-a750-d2c2-0ae3124409df,1,NLU_billing,General Billing Inquiry,Billing,billing_lookup,1,transfer to agent,refund / adjustment requires human,post-self service
+b152f85a-ac2e-ca06-2b0b-7c19f7f54ece,1,K_Change_WiFi_Password,Change WiFi Password,FAQ,,0,transfer to agent,customer requested,customer requested (no self-service)
+22d0c2c0-a8f1-adb0-5d24-b721c949cb4a,1,K_lend_payment_plan,Lend / Payment Plan,FAQ,get_faq_answer,1,self-service resolved,,
+4a3b7a28-76a8-c126-6068-72a2a44ffc08,1,NLU_sales,New Service Inquiry,Sales,get_faq_answer|fallback,0,transfer to agent,new service handoff,post-self service
+ea65c1dc-85cb-2938-a1c1-c93ea7e8eb7e,1,NLU_billing,General Billing Inquiry,Billing,billing_lookup,1,drop,Drop Down,
+1e90ac72-895d-bd10-f561-8569fe7923e8,1,NLU_billing,General Billing Inquiry,Billing,billing_lookup,1,self-service resolved,,
+1e90ac72-895d-bd10-f561-8569fe7923e8,2,NLU_Internet_home,Home Internet / WiFi Issue,Tech,network_scan|device_scan,0,self-service resolved,,
+17d95939-a60b-4e7d-7dc6-c2f194f343eb,1,NLU_Internet_mobile,Mobile Data Issue,Tech,network_scan|device_scan,1,transfer to agent,network outage in area,post-self service
+f4052a13-47ed-6c11-43e2-41be677da420,1,NLU_Internet_home,Home Internet / WiFi Issue,Tech,network_scan|device_scan,1,transfer to agent,network outage in area,post-self service
+4d19ba0b-092c-5ae3-6c26-6bdf95c08056,1,NLU_sales,New Service Inquiry,Sales,get_faq_answer|fallback,0,transfer to agent,new service handoff,post-self service
+9e70233e-cb54-c0d6-70d4-258d5c9203c8,1,K_Change_WiFi_Password,Change WiFi Password,FAQ,get_faq_answer,0,self-service resolved,,
+9e70233e-cb54-c0d6-70d4-258d5c9203c8,2,NLU_tv,TV Service Issue,Tech,network_scan,1,self-service resolved,,
+b262e190-6143-1dfc-a5cd-3216449bd89d,1,NLU_payment_claim,Payment Claim,Payment,billing_lookup,1,transfer to agent,payment dispute,post-self service
+a651b13f-bd53-27c4-3f7f-aad8af57314b,1,NLU_Internet_mobile,Mobile Data Issue,Tech,,1,transfer to agent,customer requested,customer requested (no self-service)
+e72dfca1-dd2a-ee03-1bba-7fa7154e6fd0,1,K_phone_issues,Phone Device Problems,Tech,,1,drop,Drop Mid,
+f265b7ad-f3c2-bc36-823b-5622dede1d13,1,NLU_Internet_home,Home Internet / WiFi Issue,Tech,network_scan|device_scan,1,self-service resolved,,
+b71f46a7-f795-6efa-fee8-d92ce3ac4715,1,K_Change_WiFi_Password,Change WiFi Password,FAQ,,0,transfer to agent,customer requested,customer requested (no self-service)
+e45b449d-45e8-7696-196e-055a5a1371b6,1,NLU_request_make_payment,Wants to Make a Payment,Payment,payment_process,1,transfer to agent,payment dispute,post-self service
+dd54679e-4655-7f33-950f-c77d28898746,1,NLU_billing,General Billing Inquiry,Billing,billing_lookup,1,self-service resolved,,
+e93ffbb3-7b88-230b-beec-4575a6e47dbc,1,NLU_Internet_home,Home Internet / WiFi Issue,Tech,network_scan|device_scan,1,transfer to agent,network outage in area,post-self service
+e1708485-f557-458c-f1cd-8a427e92b5d8,1,NLU_Internet_home,Home Internet / WiFi Issue,Tech,network_scan,1,drop,Drop Down,
+67022ff9-6ac6-6616-98f9-4ca4742b7b3e,1,NLU_billing,General Billing Inquiry,Billing,billing_lookup,1,self-service resolved,,
+67022ff9-6ac6-6616-98f9-4ca4742b7b3e,2,K_Change_WiFi_Password,Change WiFi Password,FAQ,get_faq_answer|fallback,0,transfer to agent,out-of-scope / fallback,post-self service
+5ef244d1-bcf6-6a06-7548-7d4cc6027571,1,NLU_disconnect_churn,Disconnect / Cancel,Churn,get_faq_answer|fallback,1,transfer to agent,retention (cancellation),post-self service
+e30f01c2-534a-6876-7e01-26fa45ff73d3,1,NLU_payment_claim,Payment Claim,Payment,billing_lookup,1,self-service resolved,,
+e30f01c2-534a-6876-7e01-26fa45ff73d3,2,NLU_Internet_mobile,Mobile Data Issue,Tech,network_scan|device_scan,0,self-service resolved,,
+e30f01c2-534a-6876-7e01-26fa45ff73d3,3,K_Change_WiFi_Password,Change WiFi Password,FAQ,get_faq_answer,0,self-service resolved,,
+e6df1213-3fc6-06b4-4598-2e02828dea34,1,NLU_promotions_offers,Promotions & Offers,Offers,,1,transfer to agent,customer requested,customer requested (no self-service)
+7c9a803e-44fd-4e38-4723-9a4ad9271cbd,1,NLU_request_make_payment,Wants to Make a Payment,Payment,payment_process,1,self-service resolved,,
+7c9a803e-44fd-4e38-4723-9a4ad9271cbd,2,NLU_billing,General Billing Inquiry,Billing,billing_lookup,0,transfer to agent,billing dispute,post-self service
+99917e70-1b94-d26e-5043-450127efb5df,1,K_phone_issues,Phone Device Problems,Tech,device_scan,1,self-service resolved,,
+99917e70-1b94-d26e-5043-450127efb5df,2,NLU_promotions_offers,Promotions & Offers,Offers,get_faq_answer|fallback,0,transfer to agent,retention offer,post-self service
+26b069fd-1fe7-6c3c-b366-17658d953098,1,K_Stores_and_Schedules,Stores & Schedules,FAQ,get_faq_answer|fallback,0,transfer to agent,out-of-scope / fallback,post-self service
+2b610d53-79b8-595f-1999-c021b28261e1,1,NLU_Internet_mobile,Mobile Data Issue,Tech,network_scan|device_scan,1,self-service resolved,,
+16f4bbba-b135-a86a-7f97-afbdbff13c49,1,NLU_disconnect_churn,Disconnect / Cancel,Churn,get_faq_answer|fallback,1,transfer to agent,retention (cancellation),post-self service
+57165510-537a-17fc-b5a1-4d7382202b4e,1,NLU_promotions_offers,Promotions & Offers,Offers,get_faq_answer|fallback,1,transfer to agent,wants better deal,post-self service
+4df73db6-cab4-b31c-2e8b-af2a05ddce99,1,NLU_billing,General Billing Inquiry,Billing,billing_lookup,1,self-service resolved,,
+5ea10e19-2c4a-5843-42ba-6cf962984c81,1,NLU_Internet_home,Home Internet / WiFi Issue,Tech,network_scan|device_scan,1,self-service resolved,,
+5ea10e19-2c4a-5843-42ba-6cf962984c81,2,K_Stores_and_Schedules,Stores & Schedules,FAQ,get_faq_answer,0,self-service resolved,,
+e820d916-8d5a-ac44-5a96-de8b8b71b05e,1,NLU_promotions_offers,Promotions & Offers,Offers,get_faq_answer,1,self-service resolved,,
+12fb72cd-ba11-08f8-1fac-0ab7e8b40d05,1,NLU_disconnect_churn,Disconnect / Cancel,Churn,get_faq_answer|fallback,1,transfer to agent,retention (cancellation),post-self service
+c6505a3f-829a-3858-b0f8-2b4d11d28546,1,NLU_billing,General Billing Inquiry,Billing,billing_lookup,1,self-service resolved,,
+c6505a3f-829a-3858-b0f8-2b4d11d28546,2,NLU_tv,TV Service Issue,Tech,network_scan,0,self-service resolved,,
+c6505a3f-829a-3858-b0f8-2b4d11d28546,3,K_Stores_and_Schedules,Stores & Schedules,FAQ,,0,transfer to agent,customer requested,customer requested (no self-service)
+941c2f37-fc22-69bc-26ce-ff7dbdf2cf97,1,NLU_Internet_home,Home Internet / WiFi Issue,Tech,,1,transfer to agent,customer requested,customer requested (no self-service)
+03976341-6e2e-a33b-e522-71a50836a29f,1,NLU_billing,General Billing Inquiry,Billing,billing_lookup,1,transfer to agent,high bill / charge explanation,post-self service
+bca6f5e8-caa1-cb88-c573-c1475fa7fa8f,1,K_Change_WiFi_Password,Change WiFi Password,FAQ,get_faq_answer,0,self-service resolved,,
+bca6f5e8-caa1-cb88-c573-c1475fa7fa8f,2,NLU_promotions_offers,Promotions & Offers,Offers,get_faq_answer,1,self-service resolved,,
+81ab7a0d-88b6-f184-4833-dfa577f006de,1,NLU_Internet_home,Home Internet / WiFi Issue,Tech,network_scan|device_scan,1,transfer to agent,network outage in area,post-self service
+21f80225-c5c8-5b1a-904b-0d7942cb646c,1,NLU_promotions_offers,Promotions & Offers,Offers,get_faq_answer|fallback,1,transfer to agent,retention offer,post-self service
+5870e36f-309a-d651-47f5-04674a772911,1,K_Change_WiFi_Password,Change WiFi Password,FAQ,get_faq_answer,0,self-service resolved,,
+5870e36f-309a-d651-47f5-04674a772911,2,NLU_Internet_mobile,Mobile Data Issue,Tech,,1,transfer to agent,customer requested,customer requested (no self-service)
+0d577434-d9b2-3ae3-69a5-439e6d02e44c,1,NLU_Internet_mobile,Mobile Data Issue,Tech,network_scan|device_scan,1,transfer to agent,device issue unresolved,post-self service
+a7d94053-6642-21e5-3d6f-6d1102bbf455,1,NLU_billing,General Billing Inquiry,Billing,,1,drop,Drop Mid,
+7c994ca1-6999-af01-113c-b2424ab196f7,1,NLU_billing,General Billing Inquiry,Billing,billing_lookup,1,transfer to agent,high bill / charge explanation,post-self service
+8c54fd21-9dcf-caea-c576-011a61cfbdb8,1,K_Change_WiFi_Password,Change WiFi Password,FAQ,get_faq_answer,0,self-service resolved,,
+8c54fd21-9dcf-caea-c576-011a61cfbdb8,2,NLU_Internet_home,Home Internet / WiFi Issue,Tech,network_scan|device_scan,1,transfer to agent,persistent issue / repeat contact,post-self service
+21b6f1b0-82d4-2da3-4e8e-09e9f205307b,1,NLU_Internet_home,Home Internet / WiFi Issue,Tech,network_scan|device_scan,1,self-service resolved,,
+21b6f1b0-82d4-2da3-4e8e-09e9f205307b,2,NLU_promotions_offers,Promotions & Offers,Offers,get_faq_answer|fallback,0,transfer to agent,promo not applied,post-self service
+799905b7-68d1-e920-a8c0-239d25c5001f,1,NLU_billing,General Billing Inquiry,Billing,,1,drop,Drop Mid,
+2d94aa7a-a94c-a412-0d70-3c0d5c1f3703,1,NLU_tv,TV Service Issue,Tech,network_scan,1,self-service resolved,,
+c508e388-0163-73ab-67f8-2f7d3f575176,1,NLU_billing,General Billing Inquiry,Billing,billing_lookup,1,self-service resolved,,
+c508e388-0163-73ab-67f8-2f7d3f575176,2,NLU_Internet_mobile,Mobile Data Issue,Tech,network_scan|device_scan,0,transfer to agent,network outage in area,post-self service
+172685bd-940a-9b41-ad9e-8f358442b8a5,1,K_Change_WiFi_Password,Change WiFi Password,FAQ,get_faq_answer,0,self-service resolved,,
+f5e2d91e-1f69-886f-925e-6eb4ac8b59d2,1,NLU_tv,TV Service Issue,Tech,network_scan,1,transfer to agent,remote reset failed,post-self service
+23c6d531-d55a-3ce3-c2d9-e98f6fb01390,1,NLU_request_make_payment,Wants to Make a Payment,Payment,payment_process,1,transfer to agent,payment dispute,post-self service
+e20efa16-26f0-1aab-e878-6ce264ac2ca8,1,NLU_Internet_home,Home Internet / WiFi Issue,Tech,network_scan|device_scan,1,transfer to agent,troubleshooting failed,post-self service
+70936d11-26a2-1f96-aec3-7b005e6552b0,1,K_Change_WiFi_Password,Change WiFi Password,FAQ,get_faq_answer,0,self-service resolved,,
+f82363a9-6766-9337-6fd3-1605e0c7e23f,1,NLU_Internet_home,Home Internet / WiFi Issue,Tech,,1,drop,Drop Mid,
+3ff3f02a-8bfd-f65a-5e35-9757e6d93868,1,NLU_Internet_mobile,Mobile Data Issue,Tech,network_scan|device_scan,1,self-service resolved,,
+3ff3f02a-8bfd-f65a-5e35-9757e6d93868,2,K_Stores_and_Schedules,Stores & Schedules,FAQ,get_faq_answer,0,self-service resolved,,
+5e414a34-84f4-3bef-a210-b5fee03c7fad,1,NLU_promotions_offers,Promotions & Offers,Offers,get_faq_answer|fallback,1,transfer to agent,promo not applied,post-self service
+ad2fb0f5-9ec3-e2b1-6ecd-c04345cefefd,1,NLU_Internet_mobile,Mobile Data Issue,Tech,network_scan|device_scan,1,transfer to agent,device issue unresolved,post-self service
+cd17a1ca-d879-5504-9264-0c848734cd72,1,NLU_sales,New Service Inquiry,Sales,,0,transfer to agent,customer requested,customer requested (no self-service)
+7f974824-515b-2334-b55b-0cad4637e4db,1,NLU_Internet_mobile,Mobile Data Issue,Tech,network_scan|device_scan,1,transfer to agent,network outage in area,post-self service
+d7466b03-b20d-b57e-d63e-f830b887409b,1,NLU_disconnect_churn,Disconnect / Cancel,Churn,get_faq_answer|fallback,1,transfer to agent,retention (cancellation),post-self service
+743229cd-098b-36c6-5bdf-eafcebcd9ab9,1,NLU_billing,General Billing Inquiry,Billing,billing_lookup,1,transfer to agent,high bill / charge explanation,post-self service
+9c9d19f6-486a-afba-4326-136139f1207b,1,K_lend_payment_plan,Lend / Payment Plan,FAQ,get_faq_answer|fallback,1,transfer to agent,out-of-scope / fallback,post-self service
+2089f150-83c3-c674-9e35-d1cfc9ee0940,1,K_Stores_and_Schedules,Stores & Schedules,FAQ,get_faq_answer,0,self-service resolved,,
+2089f150-83c3-c674-9e35-d1cfc9ee0940,2,K_phone_issues,Phone Device Problems,Tech,device_scan,1,transfer to agent,persistent issue / repeat contact,post-self service
+620ea151-047e-a88c-5a15-34e50dda9400,1,NLU_billing,General Billing Inquiry,Billing,billing_lookup,1,transfer to agent,billing dispute,post-self service
+c227ee09-6aba-e56c-87e4-b0965893ba5c,1,NLU_request_make_payment,Wants to Make a Payment,Payment,,1,drop,Drop Mid,
+119337ff-6f8e-8052-52af-ab01d78d0608,1,K_phone_issues,Phone Device Problems,Tech,device_scan,1,self-service resolved,,
+b571c0f8-f3fc-762e-3328-aa81f25421ac,1,K_phone_issues,Phone Device Problems,Tech,device_scan,1,self-service resolved,,
+b571c0f8-f3fc-762e-3328-aa81f25421ac,2,NLU_request_make_payment,Wants to Make a Payment,Payment,payment_process,0,transfer to agent,payment not reflected,post-self service
+4a530402-90c6-c753-8159-3f074122c996,1,NLU_promotions_offers,Promotions & Offers,Offers,get_faq_answer,1,self-service resolved,,
+8f0c8562-cb6b-4b4a-9579-cbf94eac5129,1,NLU_promotions_offers,Promotions & Offers,Offers,get_faq_answer|fallback,1,transfer to agent,wants better deal,post-self service
+6d3b2473-1f96-a9ba-abe4-ce8ef7ff3c93,1,NLU_payment_claim,Payment Claim,Payment,,1,transfer to agent,customer requested,customer requested (no self-service)
+e5e86ece-d469-87bf-44ab-e7c988f67091,1,NLU_Internet_home,Home Internet / WiFi Issue,Tech,network_scan|device_scan,1,transfer to agent,persistent issue / repeat contact,post-self service
+eed7fbd8-82a1-e61a-f251-43a120e8dc31,1,NLU_disconnect_churn,Disconnect / Cancel,Churn,get_faq_answer|fallback,1,transfer to agent,retention (cancellation),post-self service
+36ed819c-fb88-c717-65ee-68e9647ab36b,1,NLU_request_make_payment,Wants to Make a Payment,Payment,payment_process,1,transfer to agent,payment not reflected,post-self service
+6086ea84-35b2-e0ee-05c3-b59e83ac0dfe,1,NLU_Internet_home,Home Internet / WiFi Issue,Tech,network_scan|device_scan,1,transfer to agent,troubleshooting failed,post-self service
+a7d2b5fc-c6bf-9bf4-3423-470c19733522,1,K_phone_issues,Phone Device Problems,Tech,device_scan,1,transfer to agent,device issue unresolved,post-self service
+ffd3450b-4314-682f-7f08-09ec35bf0167,1,NLU_disconnect_churn,Disconnect / Cancel,Churn,,1,transfer to agent,customer requested,customer requested (no self-service)
+faa0a559-5e49-9277-d12e-9f476ae46f66,1,NLU_payment_claim,Payment Claim,Payment,billing_lookup,1,transfer to agent,payment not reflected,post-self service
+92df1d5c-35c6-b579-c162-ea4267619e4b,1,NLU_payment_claim,Payment Claim,Payment,billing_lookup,1,transfer to agent,payment dispute,post-self service
+8b64cd3c-6aef-2f26-509e-5c665442b5ef,1,NLU_sales,New Service Inquiry,Sales,get_faq_answer|fallback,0,transfer to agent,new service handoff,post-self service
+ffd30580-0a7f-cf08-19c9-31c99fbf9d1f,1,NLU_billing,General Billing Inquiry,Billing,billing_lookup,1,transfer to agent,billing dispute,post-self service
+892f4517-ba13-0931-063b-8728a1b9544c,1,NLU_promotions_offers,Promotions & Offers,Offers,get_faq_answer|fallback,1,transfer to agent,retention offer,post-self service
+6af6b035-c240-1775-c581-31882470113f,1,K_lend_payment_plan,Lend / Payment Plan,FAQ,,1,drop,Drop Mid,
+4cb894b4-78c9-8e34-ccf6-5e90fb8e9a4e,1,NLU_Internet_home,Home Internet / WiFi Issue,Tech,network_scan|device_scan,1,self-service resolved,,
+4cb894b4-78c9-8e34-ccf6-5e90fb8e9a4e,2,NLU_request_make_payment,Wants to Make a Payment,Payment,payment_process,0,self-service resolved,,
+285b0f3a-408b-f5af-5796-873348f39292,1,K_Stores_and_Schedules,Stores & Schedules,FAQ,get_faq_answer,0,self-service resolved,,
+382ef906-07d2-f6c7-88d0-3a22ce554862,1,NLU_Internet_mobile,Mobile Data Issue,Tech,network_scan|device_scan,1,transfer to agent,device issue unresolved,post-self service
+0d1cb48c-b957-ae47-5507-6402ff027861,1,NLU_billing,General Billing Inquiry,Billing,billing_lookup,1,transfer to agent,refund / adjustment requires human,post-self service
+0f496abb-a53d-d15f-0002-f32acca74947,1,NLU_Internet_home,Home Internet / WiFi Issue,Tech,network_scan|device_scan,1,self-service resolved,,
+0f496abb-a53d-d15f-0002-f32acca74947,2,NLU_request_make_payment,Wants to Make a Payment,Payment,payment_process,0,transfer to agent,payment dispute,post-self service
+63868acd-fbf5-f3bb-73b9-acfa0aef0407,1,NLU_tv,TV Service Issue,Tech,network_scan,1,self-service resolved,,
+63868acd-fbf5-f3bb-73b9-acfa0aef0407,2,NLU_billing,General Billing Inquiry,Billing,billing_lookup,0,self-service resolved,,
+f7887e0b-c0bf-6b8e-69a9-7e67f6529d70,1,NLU_sales,New Service Inquiry,Sales,get_faq_answer|fallback,0,transfer to agent,new service handoff,post-self service
+f1da527e-11ff-1eba-0e74-d23648a1742a,1,K_Change_WiFi_Password,Change WiFi Password,FAQ,get_faq_answer,0,self-service resolved,,
+f1da527e-11ff-1eba-0e74-d23648a1742a,2,NLU_Internet_home,Home Internet / WiFi Issue,Tech,network_scan|device_scan,1,self-service resolved,,
+dd83620c-c285-b44b-599e-7c8795fb2f51,1,NLU_Internet_home,Home Internet / WiFi Issue,Tech,network_scan,1,drop,Drop Down,
+34aca4b8-b7ef-c217-a631-74a634906455,1,NLU_promotions_offers,Promotions & Offers,Offers,get_faq_answer|fallback,1,transfer to agent,promo not applied,post-self service
+b7202786-b404-4ee3-2b00-90870ba97d68,1,NLU_billing,General Billing Inquiry,Billing,billing_lookup,1,transfer to agent,billing dispute,post-self service
+17794e9b-d009-ce69-b858-0e6333455052,1,K_Stores_and_Schedules,Stores & Schedules,FAQ,,0,drop,Drop Up,
+1975bea5-4968-8ce2-fe32-6943f8f27097,1,NLU_promotions_offers,Promotions & Offers,Offers,get_faq_answer|fallback,1,transfer to agent,promo not applied,post-self service
+d2e046c1-fb0c-dc9a-4008-1fe9abf2fe8a,1,NLU_payment_claim,Payment Claim,Payment,billing_lookup,1,self-service resolved,,
+d2e046c1-fb0c-dc9a-4008-1fe9abf2fe8a,2,NLU_Internet_mobile,Mobile Data Issue,Tech,network_scan|device_scan,0,transfer to agent,troubleshooting failed,post-self service
+64786d72-6aa6-8c3d-7ae7-8065a0f4c746,1,NLU_request_make_payment,Wants to Make a Payment,Payment,payment_process,1,transfer to agent,payment dispute,post-self service
+28b40bd2-4a00-407b-f3a0-85396c6ca544,1,NLU_billing,General Billing Inquiry,Billing,billing_lookup,1,self-service resolved,,
+28b40bd2-4a00-407b-f3a0-85396c6ca544,2,NLU_Internet_home,Home Internet / WiFi Issue,Tech,network_scan|device_scan,0,self-service resolved,,
+42bd3faa-54b9-3214-7abf-26a622410050,1,NLU_Internet_home,Home Internet / WiFi Issue,Tech,,1,drop,Drop Mid,
+6a77f15b-a69a-012e-283e-1c6237dff337,1,NLU_payment_claim,Payment Claim,Payment,,1,transfer to agent,customer requested,customer requested (no self-service)
+229ea31c-a1c5-c952-57dd-17bade25905c,1,NLU_payment_claim,Payment Claim,Payment,billing_lookup,1,transfer to agent,payment dispute,post-self service
+724894f1-ccdf-e4c1-4142-45c49329861a,1,NLU_disconnect_churn,Disconnect / Cancel,Churn,get_faq_answer|fallback,1,transfer to agent,retention (cancellation),post-self service
+11565d25-99e3-eace-8300-714268f9c667,1,K_phone_issues,Phone Device Problems,Tech,device_scan,1,self-service resolved,,
+11565d25-99e3-eace-8300-714268f9c667,2,NLU_promotions_offers,Promotions & Offers,Offers,get_faq_answer|fallback,0,transfer to agent,wants better deal,post-self service
+cc5203d0-c24c-c060-2224-2beb152c4aac,1,NLU_request_make_payment,Wants to Make a Payment,Payment,payment_process,1,transfer to agent,payment dispute,post-self service
+ba7082bb-e272-4e18-476a-ba1ad2197718,1,K_lend_payment_plan,Lend / Payment Plan,FAQ,get_faq_answer|fallback,1,transfer to agent,out-of-scope / fallback,post-self service
+38499c30-d388-46db-6b03-f90425b98d6f,1,NLU_Internet_home,Home Internet / WiFi Issue,Tech,network_scan|device_scan,1,self-service resolved,,
+38499c30-d388-46db-6b03-f90425b98d6f,2,K_Change_WiFi_Password,Change WiFi Password,FAQ,get_faq_answer,0,self-service resolved,,
+38499c30-d388-46db-6b03-f90425b98d6f,3,NLU_disconnect_churn,Disconnect / Cancel,Churn,,0,transfer to agent,customer requested,customer requested (no self-service)
+9d3cfcf8-bd4f-e995-6d00-fa2b3ac0610b,1,NLU_Internet_mobile,Mobile Data Issue,Tech,,1,drop,Drop Mid,
+8600b3fb-2798-ef2a-d81d-819243708fe1,1,K_phone_issues,Phone Device Problems,Tech,,1,drop,Drop Mid,
+e8abefc9-4cde-b284-4138-0a8ff160a4a5,1,NLU_disconnect_churn,Disconnect / Cancel,Churn,get_faq_answer|fallback,1,transfer to agent,retention (cancellation),post-self service
+bf032838-d773-b060-30d0-4c7f13dffe51,1,NLU_tv,TV Service Issue,Tech,network_scan,1,transfer to agent,remote reset failed,post-self service
+e1669b61-d256-c6d2-52bf-afbec36c2549,1,K_phone_issues,Phone Device Problems,Tech,device_scan,1,self-service resolved,,
+e1669b61-d256-c6d2-52bf-afbec36c2549,2,NLU_billing,General Billing Inquiry,Billing,billing_lookup,0,self-service resolved,,
+417970de-77b8-2ca2-b802-bd8d8b751810,1,NLU_Internet_mobile,Mobile Data Issue,Tech,network_scan|device_scan,1,self-service resolved,,
+45dfacb6-81c3-3a05-54a8-2c59b046e1ec,1,NLU_Internet_home,Home Internet / WiFi Issue,Tech,network_scan|device_scan,1,self-service resolved,,
+e1d8c678-ccff-977d-794a-2df919d9c3f1,1,NLU_Internet_home,Home Internet / WiFi Issue,Tech,network_scan|device_scan,1,transfer to agent,persistent issue / repeat contact,post-self service
+4fedf1fa-a7b7-e994-f779-4a675b0e26de,1,NLU_Internet_home,Home Internet / WiFi Issue,Tech,network_scan|device_scan,1,self-service resolved,,
+48fab9fe-9d0e-5604-0d07-c252a76c0bfe,1,K_Change_WiFi_Password,Change WiFi Password,FAQ,,0,drop,Drop Up,
+64843e9e-92c9-6dac-27a9-3e106a305143,1,NLU_tv,TV Service Issue,Tech,network_scan,1,transfer to agent,network outage in area,post-self service
+113b6829-d340-10a7-5e20-3711e5d8ad2a,1,NLU_Internet_mobile,Mobile Data Issue,Tech,network_scan|device_scan,1,self-service resolved,,
+67fab47b-011f-3028-733d-2d54c54cd9c5,1,NLU_disconnect_churn,Disconnect / Cancel,Churn,get_faq_answer|fallback,1,transfer to agent,retention (cancellation),post-self service
+7126bdef-a466-264f-19be-f97a32f62d73,1,K_Change_WiFi_Password,Change WiFi Password,FAQ,get_faq_answer,0,self-service resolved,,
+7126bdef-a466-264f-19be-f97a32f62d73,2,NLU_Internet_mobile,Mobile Data Issue,Tech,network_scan|device_scan,1,self-service resolved,,
+7126bdef-a466-264f-19be-f97a32f62d73,3,NLU_disconnect_churn,Disconnect / Cancel,Churn,get_faq_answer|fallback,0,transfer to agent,retention (cancellation),post-self service
+1264a26a-9fae-0e08-393f-488d4de2319f,1,NLU_tv,TV Service Issue,Tech,network_scan,1,self-service resolved,,
+1264a26a-9fae-0e08-393f-488d4de2319f,2,NLU_billing,General Billing Inquiry,Billing,billing_lookup,0,transfer to agent,billing dispute,post-self service
+97a571d9-ef8f-ece8-687a-099517f6b52f,1,NLU_disconnect_churn,Disconnect / Cancel,Churn,,1,transfer to agent,customer requested,customer requested (no self-service)
+07c857ac-cb8f-e5c1-ed1b-bb6c710603c6,1,NLU_Internet_home,Home Internet / WiFi Issue,Tech,network_scan|device_scan,1,self-service resolved,,
+07c857ac-cb8f-e5c1-ed1b-bb6c710603c6,2,NLU_billing,General Billing Inquiry,Billing,,0,transfer to agent,customer requested,customer requested (no self-service)
+1e97696e-1287-0eea-3f18-f5a6b5d4db35,1,NLU_billing,General Billing Inquiry,Billing,billing_lookup,1,transfer to agent,high bill / charge explanation,post-self service
+199d3864-28bf-b57b-8582-a739aaead3cf,1,NLU_request_make_payment,Wants to Make a Payment,Payment,payment_process,1,self-service resolved,,
+199d3864-28bf-b57b-8582-a739aaead3cf,2,NLU_billing,General Billing Inquiry,Billing,,0,transfer to agent,customer requested,customer requested (no self-service)
+fa69e749-6916-7821-ff86-a14e9c98387a,1,NLU_billing,General Billing Inquiry,Billing,billing_lookup,1,drop,Drop Down,
+336d0c10-c56c-95ac-627b-ce64f1fc1952,1,NLU_Internet_home,Home Internet / WiFi Issue,Tech,network_scan|device_scan,1,transfer to agent,persistent issue / repeat contact,post-self service
+ec246ee1-1320-0c6c-d752-e6f3433575ed,1,K_Stores_and_Schedules,Stores & Schedules,FAQ,,0,transfer to agent,customer requested,customer requested (no self-service)
+a399350d-6a53-3ce0-da68-6596635d54cf,1,NLU_disconnect_churn,Disconnect / Cancel,Churn,,1,transfer to agent,customer requested,customer requested (no self-service)
+2f61c33f-e892-6ade-c309-b0a86f2dcc41,1,K_phone_issues,Phone Device Problems,Tech,,1,transfer to agent,customer requested,customer requested (no self-service)
+eeee3443-0104-e1d6-de79-9b33291efc0d,1,NLU_Internet_home,Home Internet / WiFi Issue,Tech,network_scan|device_scan,1,self-service resolved,,
+561740bb-0acb-35b5-891f-bf29b47cca93,1,NLU_Internet_home,Home Internet / WiFi Issue,Tech,network_scan|device_scan,1,self-service resolved,,
+561740bb-0acb-35b5-891f-bf29b47cca93,2,NLU_promotions_offers,Promotions & Offers,Offers,get_faq_answer|fallback,0,transfer to agent,wants better deal,post-self service
+b3079a35-7cc5-5144-086b-51ff0c03e754,1,K_Change_WiFi_Password,Change WiFi Password,FAQ,get_faq_answer,0,self-service resolved,,
+b3079a35-7cc5-5144-086b-51ff0c03e754,2,K_phone_issues,Phone Device Problems,Tech,device_scan,1,self-service resolved,,
+b3079a35-7cc5-5144-086b-51ff0c03e754,3,NLU_promotions_offers,Promotions & Offers,Offers,get_faq_answer|fallback,0,transfer to agent,retention offer,post-self service
+0670bf09-29b2-0d8b-75c7-b1c82d8b4135,1,NLU_promotions_offers,Promotions & Offers,Offers,,1,drop,Drop Mid,
+df878c0d-10c0-e616-b271-4d956e930d91,1,NLU_disconnect_churn,Disconnect / Cancel,Churn,get_faq_answer|fallback,1,transfer to agent,retention (cancellation),post-self service
+5ea421df-7aab-dcaf-cb81-43422e2dc3f3,1,K_lend_payment_plan,Lend / Payment Plan,FAQ,get_faq_answer|fallback,1,transfer to agent,out-of-scope / fallback,post-self service
+eac92fab-dc49-0872-9800-7a0cb0d8cd19,1,K_Change_WiFi_Password,Change WiFi Password,FAQ,get_faq_answer,0,self-service resolved,,
+eac92fab-dc49-0872-9800-7a0cb0d8cd19,2,NLU_billing,General Billing Inquiry,Billing,,1,transfer to agent,customer requested,customer requested (no self-service)
+2ee05aeb-1353-dbe7-db49-3cd73cc38817,1,NLU_Internet_mobile,Mobile Data Issue,Tech,network_scan|device_scan,1,transfer to agent,troubleshooting failed,post-self service
+72b75d1f-c325-2be6-f1f1-c3783400d16c,1,NLU_Internet_mobile,Mobile Data Issue,Tech,network_scan|device_scan,1,self-service resolved,,
+72b75d1f-c325-2be6-f1f1-c3783400d16c,2,NLU_promotions_offers,Promotions & Offers,Offers,get_faq_answer|fallback,0,transfer to agent,retention offer,post-self service
+85ef6316-c150-ab81-190b-0485c2b8c32c,1,NLU_promotions_offers,Promotions & Offers,Offers,get_faq_answer|fallback,1,transfer to agent,retention offer,post-self service
+0be7fdd3-2cd0-fb4d-fc3a-5ddd6030be45,1,K_Change_WiFi_Password,Change WiFi Password,FAQ,get_faq_answer|fallback,0,transfer to agent,out-of-scope / fallback,post-self service
+8a4ca1aa-aba8-9f44-fabf-82451cd3982d,1,K_Change_WiFi_Password,Change WiFi Password,FAQ,get_faq_answer|fallback,0,transfer to agent,out-of-scope / fallback,post-self service
+a5107816-1b69-c7c8-7e72-cf17834e52e6,1,NLU_promotions_offers,Promotions & Offers,Offers,get_faq_answer|fallback,1,transfer to agent,promo not applied,post-self service
+85574531-cb63-99c8-3ce4-de51d0d8fcc0,1,NLU_disconnect_churn,Disconnect / Cancel,Churn,,1,drop,Drop Mid,
+0834ea5e-0f30-2a91-4a92-6f3a3daba774,1,NLU_request_make_payment,Wants to Make a Payment,Payment,payment_process,1,self-service resolved,,
+0834ea5e-0f30-2a91-4a92-6f3a3daba774,2,NLU_billing,General Billing Inquiry,Billing,billing_lookup,0,self-service resolved,,
+922d4293-fa6c-e9e4-2f6c-f093819879bf,1,NLU_payment_claim,Payment Claim,Payment,billing_lookup,1,transfer to agent,payment dispute,post-self service
+7f675e1a-e330-c3c0-ac11-fb2772ef3848,1,NLU_billing,General Billing Inquiry,Billing,,0,drop,Drop Up,
+92b7b422-2bbf-b92f-b1ea-00c36f8cbf4b,1,K_phone_issues,Phone Device Problems,Tech,device_scan,1,transfer to agent,persistent issue / repeat contact,post-self service
+01fea60c-c237-3c2e-f154-bc3b288c5310,1,NLU_Internet_home,Home Internet / WiFi Issue,Tech,network_scan|device_scan,1,transfer to agent,network outage in area,post-self service
+b84d45fb-0ec9-e378-c4b8-cd7a2d717736,1,NLU_billing,General Billing Inquiry,Billing,billing_lookup,1,transfer to agent,high bill / charge explanation,post-self service

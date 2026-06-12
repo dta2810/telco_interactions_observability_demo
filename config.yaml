@@ -1,0 +1,19 @@
+# Single source of truth — EDIT this file to deploy the demo on another workspace.
+databricks:
+  host:         https://<your-workspace>.azuredatabricks.net   # workspace URL
+  profile:      DEFAULT            # ~/.databrickscfg profile (auth — never put tokens in the repo)
+  warehouse_id: <serverless-sql-warehouse-id>   # a Serverless SQL warehouse: runs all SQL + ai_query
+
+unity_catalog:
+  catalog: <your_catalog>          # must exist; you need CREATE SCHEMA + CREATE VOLUME on it
+  schema:  contact_center_observability   # created by the deploy (change if you want)
+
+model:
+  endpoint: databricks-claude-sonnet-4-6   # foundation-model endpoint used by ai_query / ai_* functions
+
+generation:
+  n:    150                        # number of synthetic conversations to generate
+  seed: 123
+
+genie:
+  space_id: ""                     # leave EMPTY to create a new Genie space; build_genie prints the id to paste back here
